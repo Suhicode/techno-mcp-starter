@@ -1,0 +1,11 @@
+# Python dependencies for techno-mcp-starter MCP servers and diagnostic tools
+# Install with: pip install -r requirements.txt
+
+# Sentry MCP requirements
+sentry-sdk>=1.40.0
+
+# Database diagnostics
+psycopg2-binary>=2.9.9
+
+# AWS API MCP requirements (boto3)
+boto3>=1.34.0
